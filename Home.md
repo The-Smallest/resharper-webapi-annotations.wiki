@@ -4,4 +4,4 @@ Simple example, that explains everything
 ![Code Issues without external annotations](wiki/images/before.png "Before")
 
 ### After
-![No Code Issues after](../images/after.png "After")
+![No Code Issues after](wiki/images/after.png "After")
