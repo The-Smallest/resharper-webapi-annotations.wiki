@@ -1,7 +1,7 @@
 Simple example, that explains everything
 
 ### Before
-![Code Issues without external annotations](images/before.png "Before")
+![Code Issues without external annotations](Images/before.png "Before")
 
 ### After
-![No Code Issues after](images/after.png "After")
+![No Code Issues after](Images/after.png "After")
