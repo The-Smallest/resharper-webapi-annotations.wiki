@@ -1,1 +1,7 @@
-Welcome to the resharper-webapi-annotations wiki!
+Simple example, that explains everything
+
+### Before
+![Code Issues without external annotations](images/before.png "Before")
+
+### After
+![No Code Issues after](images/after.png "After")
